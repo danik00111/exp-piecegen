@@ -47,9 +47,9 @@ class ExpGenerator {
   // ai generated code ends here
 }
 
-const generator = new ExpGenerator({droughtboost:1/12, ebase:1.5, edelay:8}); // The default.
+const generator = new ExpGenerator({linear:1/8, ebase:1.5, edelay:8}); // The default.
 let queue = '';
-for(let i=0; i<1e5; i++) queue += generator.next();
+for(let i=0; i<500; i++) queue += generator.next();
 console.log(queue);
 /*
 const fs = require('node:fs');
